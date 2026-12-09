@@ -1,0 +1,34 @@
+{
+  "name": "[تست] دفتر انبار",
+  "short_name": "انبار (تست)",
+  "description": "مدیریت موجودی و تراکنش‌های انبار",
+  "id": "./index-test.html",
+  "start_url": "./index-test.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "dir": "rtl",
+  "lang": "fa",
+  "background_color": "#f4efe2",
+  "theme_color": "#a5372a",
+  "icons": [
+    {
+      "src": "icon-test-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-test-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-test-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
